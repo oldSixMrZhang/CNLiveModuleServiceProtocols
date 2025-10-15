@@ -1,0 +1,2 @@
+# CNLiveModuleServiceProtocols
+网家家组件__模块对外接口的协议集合库,由所有开发者共同维护。
